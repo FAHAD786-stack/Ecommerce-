@@ -1,0 +1,71 @@
+/* App.css */
+/* NAVBAR TEXT + ICON FIX FOR DARK MODE */
+.navbar-theme .navbar-brand,
+.navbar-theme .nav-link,
+.navbar-theme .dropdown-toggle,
+.navbar-theme .dropdown-item {
+  color: var(--text) !important;
+}
+
+/* ICON COLOR */
+.navbar-theme svg {
+  color: var(--text);
+}
+
+/* HOVER EFFECT */
+.navbar-theme .nav-link:hover,
+.navbar-theme .dropdown-item:hover {
+  color: var(--primary-color) !important;
+}
+
+/* DROPDOWN DARK FIX */
+[data-theme="dark"] .dropdown-menu {
+  background-color: #020617;
+}
+
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* LIGHT THEME VARIABLES */
+:root {
+  --bg: #f9fafb;
+  --text: #111827;
+  --card: #ffffff;
+  --nav: #ffffff;
+  --border: #e5e7eb;
+}
+
+/* DARK THEME VARIABLES */
+[data-theme="dark"] {
+  --bg: #020617;
+  --text: #e5e7eb;
+  --card: #0f172a;
+  --nav: #020617;
+  --border: #1e293b;
+}
+
+/* GLOBAL */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* NAVBAR */
+.navbar-theme {
+  background-color: var(--nav) !important;
+}
+
+/* CARD / DROPDOWN / MODAL */
+.card,
+.dropdown-menu,
+.modal-content {
+  background-color: var(--card);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+/* SMOOTH TRANSITION */
+* {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
